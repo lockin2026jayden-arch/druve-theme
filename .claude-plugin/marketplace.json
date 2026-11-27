@@ -1,0 +1,11 @@
+{
+  "name": "druve-theme",
+  "owner": { "name": "lockin2026jayden-arch" },
+  "plugins": [
+    {
+      "name": "druve-theme",
+      "source": "./",
+      "description": "Druve look for Claude: ink and indigo scene, a filling context bar, and two pixel companions."
+    }
+  ]
+}
